@@ -1,0 +1,30 @@
+# macOS
+.DS_Store
+__MACOSX/
+._*
+
+# Arduino / editor temporary files
+*.tmp
+*.bak
+.vscode/
+.theia/
+
+# MATLAB temporary files
+*.asv
+*.m~
+*.mlx.autosave
+*.mat
+*.fig
+
+# Generated logs/data
+*.log
+*.csv
+
+# PCB manufacturing outputs unless intentionally added later
+gerbers/
+*.zip
+*.gbr
+*.drl
+*.cam
+*.ipc
+*.bom

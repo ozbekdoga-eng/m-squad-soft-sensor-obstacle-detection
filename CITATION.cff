@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this repository or build on this work, please cite the associated IEEE Robotics and Automation Letters paper."
+type: software
+title: "M-SQuad Soft-Sensor Obstacle Detection"
+authors:
+  - family-names: "Özbek"
+    given-names: "Doğa"
+  - family-names: "Yılmaz"
+    given-names: "Talip Batuhan"
+  - family-names: "Kalın"
+    given-names: "Mert Ali İhsan"
+  - family-names: "Şentürk"
+    given-names: "Kutay"
+  - family-names: "Özcan"
+    given-names: "Onur"
+doi: "10.1109/LRA.2022.3141655"
+date-released: "2022-01-10"
