@@ -1,5 +1,7 @@
 # M–SQuad Soft-Sensor Obstacle Detection
 
+<img width="550" height="415" alt="ozcan1-3141655-small" src="https://github.com/user-attachments/assets/d118679f-772f-4ce2-94dc-f1299f45fb3c" />
+
 This repository contains selected hardware and control files for M–SQuad, a modular miniature soft C-legged quadruped robot that uses 3D-printed soft sensors for obstacle detection.
 
 M–SQuad was developed as a modular soft quadruped platform where the body is divided into front, middle, and rear modules. The modules are connected using coil-spring-shaped conductive TPU sensors. These sensors act both as structural connectors and sensing elements. During locomotion, body deformation changes the sensor resistance, allowing the robot to detect obstacle interaction and distinguish between scalable and non-scalable obstacles.
